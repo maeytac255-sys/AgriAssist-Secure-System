@@ -1,0 +1,6 @@
+Options -Indexes
+Require all granted
+
+<FilesMatch "^(?!index\.php$|api\.php$).+\.php$">
+    Require all denied
+</FilesMatch>

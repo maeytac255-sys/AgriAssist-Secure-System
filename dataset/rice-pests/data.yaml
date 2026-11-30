@@ -1,0 +1,14 @@
+path: ../
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 6
+names: ['brown-planthopper', 'green-leafhopper', 'leaf-folder', 'rice-bug', 'stem-borer', 'whorl-maggot']
+
+roboflow:
+  workspace: data-science-project
+  project: common-rice-pests-philippines
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/data-science-project/common-rice-pests-philippines/dataset/1

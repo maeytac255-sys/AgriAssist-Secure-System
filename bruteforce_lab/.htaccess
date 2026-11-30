@@ -1,0 +1,6 @@
+Options -Indexes
+Require local
+
+<FilesMatch "^(lab_bootstrap\.php|config\.php|config\.example\.php|seed_account\.php|\.env.*)$">
+    Require all denied
+</FilesMatch>
